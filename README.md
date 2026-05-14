@@ -1,6 +1,6 @@
-# Repo-Guard
+# ajay-repo-guard
 
-Repo-Guard is a web service built with Go that integrates with GitHub repositories to automatically manage duplicate issues. 
+ajay-repo-guard is a web service built with Go that integrates with GitHub repositories to automatically manage duplicate issues. 
 It detects, closes duplicate issues, and comments with links to similar existing issues, enhancing repository management and user communication.
 
 ## Features
@@ -19,5 +19,5 @@ It detects, closes duplicate issues, and comments with links to similar existing
 
 ## Usage
 
-  - Go to the [GitHub App installation page](https://repo-guard.koyeb.app).
-  - Click **Authorize Repo Guard** and select the repositories you want to integrate with Repo-Guard.
+  - Go to the [GitHub App installation page](https://ajay-repo-guard.koyeb.app).
+  - Click **Authorize Repo Guard** and select the repositories you want to integrate with ajay-repo-guard.

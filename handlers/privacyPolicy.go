@@ -4,7 +4,7 @@ import (
 	"context"
 	"net/http"
 
-	"github.com/kailashchoudhary11/repo-guard/templates"
+	"github.com/2514Ajaykumar/ajay-repo-guard/templates"
 )
 
 func PrivacyPolicy(w http.ResponseWriter, r *http.Request) {

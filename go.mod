@@ -1,4 +1,4 @@
-module github.com/kailashchoudhary11/repo-guard
+module github.com/2514Ajaykumar/ajay-repo-guard
 
 go 1.25.3
 

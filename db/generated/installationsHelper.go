@@ -3,7 +3,7 @@ package db
 import (
 	"encoding/json"
 
-	"github.com/kailashchoudhary11/repo-guard/models"
+	"github.com/2514Ajaykumar/ajay-repo-guard/models"
 )
 
 func (i Installation) Config() (*models.InstallationConfig, error) {

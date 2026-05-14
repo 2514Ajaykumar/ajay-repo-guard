@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-Repo-Guard is a GitHub App that automatically detects duplicate issues using AI-powered semantic similarity. When a new issue is opened, it compares it against existing issues via a Python ML service (sentence-transformers with BAAI/bge-m3 embeddings), then comments with links to similar issues and optionally closes the duplicate.
+ajay-repo-guard is a GitHub App that automatically detects duplicate issues using AI-powered semantic similarity. When a new issue is opened, it compares it against existing issues via a Python ML service (sentence-transformers with BAAI/bge-m3 embeddings), then comments with links to similar issues and optionally closes the duplicate.
 
 ## Development Commands
 

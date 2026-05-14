@@ -12,7 +12,7 @@ import (
 	"strconv"
 
 	"github.com/google/go-github/v62/github"
-	"github.com/kailashchoudhary11/repo-guard/models"
+	"github.com/2514Ajaykumar/ajay-repo-guard/models"
 )
 
 type ProjectDetail struct {

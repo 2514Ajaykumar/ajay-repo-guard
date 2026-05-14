@@ -6,11 +6,11 @@ import (
 	"net/http"
 	"strconv"
 
-	db "github.com/kailashchoudhary11/repo-guard/db/generated"
-	"github.com/kailashchoudhary11/repo-guard/initializers"
-	"github.com/kailashchoudhary11/repo-guard/models"
-	"github.com/kailashchoudhary11/repo-guard/services"
-	"github.com/kailashchoudhary11/repo-guard/templates"
+	db "github.com/2514Ajaykumar/ajay-repo-guard/db/generated"
+	"github.com/2514Ajaykumar/ajay-repo-guard/initializers"
+	"github.com/2514Ajaykumar/ajay-repo-guard/models"
+	"github.com/2514Ajaykumar/ajay-repo-guard/services"
+	"github.com/2514Ajaykumar/ajay-repo-guard/templates"
 )
 
 func Setup(w http.ResponseWriter, r *http.Request) {

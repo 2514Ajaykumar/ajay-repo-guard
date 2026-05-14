@@ -10,7 +10,7 @@ import templruntime "github.com/a-h/templ/runtime"
 
 import (
 	"fmt"
-	"github.com/kailashchoudhary11/repo-guard/models"
+	"github.com/2514Ajaykumar/ajay-repo-guard/models"
 )
 
 func SetupPage(installationID string, username string, config models.InstallationConfig) templ.Component {

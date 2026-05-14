@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"net/http"
 
-	"github.com/kailashchoudhary11/repo-guard/handlers"
-	"github.com/kailashchoudhary11/repo-guard/initializers"
+	"github.com/2514Ajaykumar/ajay-repo-guard/handlers"
+	"github.com/2514Ajaykumar/ajay-repo-guard/initializers"
 )
 
 func main() {

@@ -11,11 +11,11 @@ import (
 	"strings"
 
 	"github.com/google/go-github/v62/github"
-	db "github.com/kailashchoudhary11/repo-guard/db/generated"
-	"github.com/kailashchoudhary11/repo-guard/helpers"
-	"github.com/kailashchoudhary11/repo-guard/initializers"
-	"github.com/kailashchoudhary11/repo-guard/models"
-	"github.com/kailashchoudhary11/repo-guard/services"
+	db "github.com/2514Ajaykumar/ajay-repo-guard/db/generated"
+	"github.com/2514Ajaykumar/ajay-repo-guard/helpers"
+	"github.com/2514Ajaykumar/ajay-repo-guard/initializers"
+	"github.com/2514Ajaykumar/ajay-repo-guard/models"
+	"github.com/2514Ajaykumar/ajay-repo-guard/services"
 )
 
 type batchIssue struct {

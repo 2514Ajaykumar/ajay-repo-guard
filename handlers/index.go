@@ -6,7 +6,7 @@ import (
 	"net/http"
 	"os"
 
-	"github.com/kailashchoudhary11/repo-guard/templates"
+	"github.com/2514Ajaykumar/ajay-repo-guard/templates"
 )
 
 func Index(w http.ResponseWriter, r *http.Request) {
